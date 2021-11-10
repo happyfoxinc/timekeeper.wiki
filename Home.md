@@ -1,1 +1,1 @@
-Welcome to the timekeeper wiki!
+Welcome to the timekeeper
